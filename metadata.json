@@ -1,0 +1,5 @@
+{
+  "name": "AI Vocabulary Generator",
+  "description": "An application that allows users to paste article text, uses AI to extract key vocabulary, displays it in a structured list, and provides an option to export the list as a CSV file.",
+  "requestFramePermissions": []
+}
